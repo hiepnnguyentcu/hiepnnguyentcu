@@ -1,8 +1,8 @@
-role: software engineer + cs grad student. 
-
-work experience: backend systems and ml/llm pipelines for high-throughput production services. 
+graduate student researcher in formal methods
 
 research focus: ai-assisted coding agents, formal verification, code verification.
+
+previous work experience: backend systems and ml/llm pipelines for high-throughput production services. 
 
 **experience**
 - *texas christian university* - graduate student researcher
