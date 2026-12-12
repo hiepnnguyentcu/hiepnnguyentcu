@@ -1,4 +1,4 @@
-graduate student researcher in formal methods
+PhD student in formal methods
 
 research focus: ai-assisted coding agents, formal verification, code verification.
 
